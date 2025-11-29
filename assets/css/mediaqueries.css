@@ -1,0 +1,111 @@
+@media(max-width:992px) {
+    #menu {
+        gap: 5px;
+
+        ul {
+            display: none;
+            position: absolute;
+            top: 70px;
+            left: 5%;
+            right: 5%;
+            width: 90%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--nav-bg);
+            border: 2px solid var(--electric);
+            border-top: 0;
+            border-radius: 0 0 10px 10px;
+            padding: 20px;
+            gap: 10px;
+            z-index: 2;
+
+            li {
+                margin: 5px;
+
+                a {
+                    background: linear-gradient(to right, var(--text-h1-1), var(--text-h1-2));
+                    color: transparent;
+                    background-clip: text;
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+
+    .cart-icon {
+        height: 33px;
+        margin-right: 0rem;
+        margin-top: 4px;
+    }
+
+    .menu-label {
+        display: flex;
+        cursor: pointer;
+
+        img {
+            height: 20px !important;
+            width: 25px !important;
+        }
+    }
+
+    #menu-toggle:checked+ul {
+        display: flex;
+    }
+
+    .card {
+        display: none;
+    }
+
+    .description {
+        text-align: center;
+        width: unset;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        h1 {
+            width: 90%;
+            max-width: 500px;
+            min-width: unset;
+        }
+
+        p {
+            width: 115% !important;
+            font-size: 14px !important;
+            max-width: 600px;
+        }
+    }
+
+    .info {
+
+        .info-card-container {
+            max-width: 80%;
+
+            .info-card {
+                width: 300px;
+            }
+        }
+
+    }
+
+    .discover {
+
+        .discover-info {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .discover-cards {
+            flex-direction: column;
+
+            img {
+                width: 50% !important;
+            }
+        }
+
+    }
+
+}

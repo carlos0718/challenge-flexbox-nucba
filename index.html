@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello World</title>
+  <link href='/style.css' rel='stylesheet'/>
+</head>
+<body>
+  <header>
+    <a href="/flexbox.html">Flexbox</a>
+  </header>
+  <h1>Hello, world to HTML 5!</h1>
+  <h3> Etiquetas en BLOQUE</h3>
+  <pre>
+    <code>
+      &lt;h1&gt;&lt;h2&gt;
+      &lt;h3&gt;&lt;h4&gt;
+      &lt;h5&gt;&lt;h6&gt;
+      &lt;li&gt;&lt;ul&gt;&lt;ol&gt;
+      &lt;header&gt;&lt;nav&gt;
+      &lt;article&gt;&lt;section&gt;
+      &lt;footer&gt;&lt;form&gt;
+    </code>
+  </pre>
+  <h3> Etiquetas en LINEA</h3>
+  <pre>
+    <code>
+      &lt;a&gt; &lt;b&gt; 
+      &lt;br/&gt; &lt;span&gt;
+      &lt;img/&gt; &lt;strong/&gt;
+      &lt;input/&gt; &lt;button/&gt;
+      &lt;label/&gt; &lt;textarea/&gt;
+      &lt;em&gt; &lt;i&gt;
+      &lt;small&gt; &lt;sub&gt;
+      &lt;sup&gt; &lt;mark&gt;
+      &lt;del&gt; &lt;ins&gt;
+      &lt;u&gt; &lt;s&gt;
+      &lt;bdo&gt; &lt;q&gt;
+    </code>
+  </pre>
+  <hr>
+  <section>
+    <h3>Usando las etiquetas</h3>
+
+    <section>
+      <h3>Etiquetas li - ol - ul</h3>
+       li
+      <li>Uno</li>
+      <li>Dos</li>
+      ol
+      <ol>
+        <li>Tres</li>
+        <li>Cuatro</li>
+        <li>Cinco</li>
+      </ol>
+      ol en romanos
+      <ol type="i" start="3">
+        <li> tres en romanos</li>
+        <li> cuatro en romanos </li>
+        <li> cinco en romanos</li>
+      </ol>
+      ul
+      <ul>
+        <li>Seis</li>
+        <li>Siete</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Etiquetas para hacer una Tabla</h3>
+      <table>
+        <thead>
+          <th>Nombre</th>
+          <th>Apellido</th>
+          <th>Edad</th>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Juan</td>
+            <td>Perez</td>
+            <td>20</td>
+          </tr>
+          <tr>
+            <td>Maria</td>
+            <td>Lopez</td>
+            <td>22</td>
+          </tr>
+          <tr>
+            <td>Pedro</td>
+            <td>Gonzalez</td>
+            <td>24</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h3>Etiquetas para checks</h3>
+      <span>Elija los colores que desea:</span>
+      <input type="checkbox" id="rojo">
+      <label for="rojo">rojo</label>
+      <input type="checkbox" id="amarillo">
+      <label for="amarillo">amarillo</label>
+    </section>
+
+    <section>
+      <h3>Etiquetas para radio button</h3>
+      <span>De que equipo sos:</span>
+      <input type="radio" id="Boca jr" name="equipo">
+      <label for="Boca jr">Boca jr</label>
+      <input type="radio" id="River" name="equipo">
+      <label for="River">River</label>
+      <input type="radio" id="Tigre" name="equipo">
+      <label for="Tigre">Tigre</label>
+    </section>
+  </section>
+
+  <section>
+    <h3><u>Formularios</u></h3>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" name="nombre" id="nombre">
+      <br/>
+      <br/>
+      <label for="apellido">Apellido:</label>
+      <input type="text" name="apellido" id="apellido">
+      <br/>
+      <br/>
+      <label for="edad">Edad:</label>
+      <input type="number" name="edad" id="edad">
+      <br>
+      <br>
+      <label for="birthday">Cumpleaños</label>
+      <input type="date" name="birthday" id="birthday"/>
+      <br>
+      <br>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section>
+    <h3>Seleccion</h3>
+    <label for="pais">Elija su pais:</label>
+    <select name="pais" id="pais">
+      <option value="1">Argentina</option>
+      <option value="2">Perú</option>
+      <option value="3">Brasil</option>
+    </select>
+    <br>
+    <br>
+    <label for="myBrowser">Choose a browser from this list:</label>
+    <input list="browsers" id="myBrowser" name="myBrowser" />
+    <datalist id="browsers">
+      <option value="Chrome"></option>
+      <option value="Firefox"></option>
+      <option value="Opera"></option>
+      <option value="Safari"></option>
+      <option value="Microsoft Edge"></option>
+    </datalist>
+  </section>
+  
+  <br>
+  <br>
+  <br>
+  <br>
+  <a href="/flexbox.html">Flex box</a>
+</body>
+</html>
